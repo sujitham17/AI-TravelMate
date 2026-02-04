@@ -1,0 +1,11 @@
+act_id,dest_id,name,duration_hours,category
+1,1,Sightseeing viewpoint,2,culture
+2,1,Guided trek,6,adventure
+3,2,Beach lounge & swim,4,relaxation
+4,2,Sunset party,3,nightlife
+5,3,White-water rafting,5,adventure
+6,3,Forest hike,4,adventure
+7,4,City heritage walk,3,culture
+8,4,Local food tour,2,culture
+9,5,Scuba diving,3,adventure
+10,6,Yoga & wellness session,2,relaxation

@@ -1,0 +1,7 @@
+hotel_id,dest_id,name,price_per_night,stars
+1,1,Hillview Lodge,25,3
+2,2,Sunset Resort,50,4
+3,3,Rivercamp Stay,30,3
+4,4,Heritage Inn,20,3
+5,5,Island Grand,120,5
+6,6,Forest Bungalows,45,4
